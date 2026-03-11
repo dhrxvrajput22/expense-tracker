@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utils.css">
+    <title>Money Saver</title>
+    
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Money Saver</h1>
+            <h2>your personalized expense tracker app</h2>
+        </nav>
+    </header>
+<form id="expense-form">
+    
+     <div class="income">
+        <p>please tell your income per month (in ₹)</p>
+        <input type="number" min="10000" inputmode="numeric" max="1000000" id="income" required>
+    </div>
+<div class="main">
+    <div class="expenses1">
+        <h2>YOUR EXPENSES</h2>
+        <div class="expense-row">
+            <label  class="lbl">Expenses on Food (in ₹)</label>
+            <input type="number"  min="0" max="1000000" class="expenses" required>
+            
+        </div>
+        <div class="expense-row">
+             <label  class="lbl">Expenses on Travel (in ₹)</label>
+            <input type="number"  min="0" max="1000000" class="expenses" required>
+
+        </div>
+        <div class="expense-row">
+             <label  class="lbl">Expenses on Rent (in ₹)</label>
+            <input type="number" min="0" max="1000000"class="expenses" required>
+        </div>
+
+        <div class="expense-row">
+            <label  class="lbl">Other Expenses (in ₹)</label>
+            <input type="number"  min="0" max="1000000" class="expenses" required>
+        </div>
+    </div>
+
+    <div id="result"></div>
+</div>
+    <div class="btn">
+        <button id="btnin">SUBMIT</button>
+    </div>
+  
+</form>
+
+
+        
+
+<script src="index.js"></script>
+</body>
+
+</html>

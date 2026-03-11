@@ -1,0 +1,9 @@
+input[type="number"] {
+    appearance: textfield;
+}
+input{
+    border: 2px solid green;
+    border-radius: 5px;
+    padding: 8px 18px;
+  margin: 2px;
+}
